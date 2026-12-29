@@ -3,7 +3,7 @@ import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase
 import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 import {getDatabase,ref,set,onValue} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js';
 // Replace these values with your Firebase Web app configuration.
-const firebaseConfig={apiKey:'YOUR_WEB_API_KEY',authDomain:'YOUR_PROJECT_ID.firebaseapp.com',databaseURL:'https://YOUR_DATABASE_URL',projectId:'YOUR_PROJECT_ID',appId:'YOUR_APP_ID'};
+const firebaseConfig={apiKey:'AIzaSyCFk0-yxbPrryv667rI5v3gX6yqtx24FNg',authDomain:'esp32-c97a0.firebaseapp.com',databaseURL:'https://esp32-c97a0-default-rtdb.firebaseio.com/',projectId:'esp32-c97a0',appId:'1:265636975364:web:7d8e673816efe83d507651'};
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getDatabase(app);
 const el=id=>document.getElementById(id),message=text=>el('message').textContent=text;
 let unsubscribe=null;
